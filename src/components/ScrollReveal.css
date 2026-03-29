@@ -1,0 +1,41 @@
+.scroll-reveal {
+  margin: 20px 0;
+  padding: 0;
+  font-size: inherit;
+  line-height: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  will-change: transform;
+}
+
+.scroll-reveal-text {
+  margin: 0;
+  padding: 0;
+  display: inline;
+  word-wrap: break-word;
+  font-size: clamp(1.6rem, 4vw, 3rem);
+  line-height: 1.5;
+  font-weight: 600;
+}
+
+.scroll-reveal-text .word {
+  display: inline-block;
+  will-change: filter, opacity;
+  margin-right: 0.25em;
+  backface-visibility: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Ensure text rendering is crisp */
+.word {
+  display: inline-block;
+  backface-visibility: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Optional: Add a subtle glow effect to words being revealed */
+@media (prefers-reduced-motion: no-preference) {
+  .scroll-reveal-text .word {
+    transition: text-shadow 0.1s ease-out;
+  }
+}

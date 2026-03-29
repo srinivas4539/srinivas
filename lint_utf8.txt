@@ -1,0 +1,66 @@
+﻿
+> atc-portal@0.0.0 lint
+> eslint .
+
+
+C:\Users\bcdev\gamified\atc-portal\src\components\AdminModule.jsx
+    2:10  error  'useAuth' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+   89:18  error  'e' is defined but never used                                                   no-unused-vars
+  317:18  error  'err' is defined but never used                                                 no-unused-vars
+
+C:\Users\bcdev\gamified\atc-portal\src\components\BlogsModule.jsx
+  5:45  error  'doc' is defined but never used. Allowed unused vars must match /^[A-Z_]/u        no-unused-vars
+  5:50  error  'setDoc' is defined but never used. Allowed unused vars must match /^[A-Z_]/u     no-unused-vars
+  5:79  error  'updateDoc' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\bcdev\gamified\atc-portal\src\components\ClaimsModule.jsx
+    5:36  error  'getDocs' is defined but never used. Allowed unused vars must match /^[A-Z_]/u        no-unused-vars
+    5:50  error  'setDoc' is defined but never used. Allowed unused vars must match /^[A-Z_]/u         no-unused-vars
+   52:18  error  'e' is defined but never used                                                         no-unused-vars
+  120:13  error  'role' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\bcdev\gamified\atc-portal\src\components\EventsModule.jsx
+   5:62  error  'orderBy' is defined but never used. Allowed unused vars must match /^[A-Z_]/u              no-unused-vars
+  20:12  error  'paymentScr' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\bcdev\gamified\atc-portal\src\components\GamificationModule.jsx
+   3:66  error  'useToast' is defined but never used. Allowed unused vars must match /^[A-Z_]/u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          no-unused-vars
+   5:15  error  'getDoc' is defined but never used. Allowed unused vars must match /^[A-Z_]/u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            no-unused-vars
+   7:14  error  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           react-refresh/only-export-components
+  25:13  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+  23 |     useEffect(() => {
+  24 |         if (profile?.pendingBadges && profile.pendingBadges.length > 0) {
+> 25 |             setCurrentBadge(profile.pendingBadges[0]);
+     |             ^^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  26 |         } else {
+  27 |             setCurrentBadge(null);
+  28 |         }  react-hooks/set-state-in-effect
+  98:9   error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+   96 |
+   97 |     useEffect(() => {
+>  98 |         setLoading(true);
+      |         ^^^^^^^^^^ Avoid calling setState() directly within an effect
+   99 |         if (!profile?.department && view === 'dept') {
+  100 |             setLoading(false);
+  101 |             return;                                                               react-hooks/set-state-in-effect
+
+C:\Users\bcdev\gamified\atc-portal\src\context\AuthContext.jsx
+  29:14  error  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  46:17  error  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+Γ£û 19 problems (19 errors, 0 warnings)
+

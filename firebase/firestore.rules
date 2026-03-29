@@ -1,0 +1,59 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isAdmin() {
+      return request.auth != null && 
+             get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == "admin";
+    }
+
+    function isOwner(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    match /users/{uid} {
+      allow read: if request.auth != null;
+      allow create: if false; // Only Cloud Functions can create users
+      allow update: if isOwner(uid) && 
+                       request.resource.data.diff(resource.data).affectedKeys()
+                       .hasOnly(['bio', 'interests', 'profilePhoto', 'personalEmail']);
+      allow update: if isAdmin();
+      allow delete: if isAdmin();
+    }
+
+    // Explicitly allow reading events for all authenticated users
+    match /events/{eventId} {
+      allow read: if request.auth != null;
+      allow write: if isAdmin();
+      
+      match /registrations/{regId} {
+        allow read: if request.auth != null;
+        allow write: if isAdmin() || (isOwner(regId) && request.resource.data.status == 'pending');
+      }
+    }
+
+    // Leaderboards are readable by all
+    match /leaderboards/{boardId} {
+      allow read: if request.auth != null;
+    }
+
+    // Claims and Blogs
+    match /claims/{claimId} {
+      allow read: if request.auth != null;
+      allow create: if request.auth != null;
+      allow update, delete: if isAdmin();
+    }
+
+    match /blogs/{blogId} {
+      allow read: if true; // Publicly readable
+      allow create: if request.auth != null;
+      allow update, delete: if isAdmin() || (request.auth != null && resource.data.authorUid == request.auth.uid);
+    }
+    
+    // System settings
+    match /settings/{settingId} {
+      allow read: if request.auth != null;
+      allow write: if isAdmin();
+    }
+  }
+}

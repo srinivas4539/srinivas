@@ -1,0 +1,111 @@
+﻿
+> atc-portal@0.0.0 build
+> vite build
+
+[36mvite v8.0.3 [32mbuilding client environment for production...[36m[39m
+[2K
+transforming...Γ£ô 1762 modules transformed.
+rendering chunks...
+node.exe : [31mΓ£ù[39m 
+Build failed in 1.27s
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: ([31mΓ£  
+  ù[39m Build failed in 1   
+ .27s:String) [], RemoteE    
+xception
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+[31merror during build:
+[31mBuild failed with 1 
+error:
+
+[31m[MISSING_EXPORT] 
+Error:[0m "TierBadge" is 
+not exported by 
+"src/components/UI.jsx".
+   [38;5;246mΓò¡[0m[38;5;2
+46mΓöÇ[0m[38;5;246m[[0m sr
+c/pages/PortfolioPage.jsx:5:1
+9 [38;5;246m][0m
+   [38;5;246mΓöé[0m
+ [38;5;246m5 Γöé[0m [38;5;
+249mi[0m[38;5;249mm[0m[38
+;5;249mp[0m[38;5;249mo[0m
+[38;5;249mr[0m[38;5;249mt[
+0m[38;5;249m [0m[38;5;249m
+{[0m[38;5;249m [0m[38;5;2
+49mS[0m[38;5;249mp[0m[38;
+5;249mi[0m[38;5;249mn[0m[
+38;5;249mn[0m[38;5;249me[0
+m[38;5;249mr[0m[38;5;249m,
+[0m[38;5;249m 
+[0mTierBadge[38;5;249m [0m
+[38;5;249m}[0m[38;5;249m 
+[0m[38;5;249mf[0m[38;5;249
+mr[0m[38;5;249mo[0m[38;5;
+249mm[0m[38;5;249m [0m[38
+;5;249m"[0m[38;5;249m.[0m
+[38;5;249m.[0m[38;5;249m/[
+0m[38;5;249mc[0m[38;5;249m
+o[0m[38;5;249mm[0m[38;5;2
+49mp[0m[38;5;249mo[0m[38;
+5;249mn[0m[38;5;249me[0m[
+38;5;249mn[0m[38;5;249mt[0
+m[38;5;249ms[0m[38;5;249m/
+[0m[38;5;249mU[0m[38;5;24
+9mI[0m[38;5;249m"[0m[38;5
+;249m;[0m
+ [38;5;240m  Γöé[0m        
+           
+ΓöÇΓöÇΓöÇΓöÇΓö¼ΓöÇΓöÇΓöÇΓöÇ  
+ [38;5;240m  Γöé[0m        
+               
+Γò░ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ 
+Missing export
+[38;5;246mΓöÇΓöÇΓöÇΓò»[0m
+[31m
+    at aggregateBindingErrors
+IntoJsError (file:///C:/Users
+/bcdev/gamified/atc-portal/no
+de_modules/rolldown/dist/shar
+ed/error-BLhcSyeg.mjs:48:18)
+    at unwrapBindingResult (f
+ile:///C:/Users/bcdev/gamifie
+d/atc-portal/node_modules/rol
+ldown/dist/shared/error-BLhcS
+yeg.mjs:18:128)
+    at #build (file:///C:/Use
+rs/bcdev/gamified/atc-portal/
+node_modules/rolldown/dist/sh
+ared/rolldown-build-CPrIX9V6.
+mjs:3313:34)
+    at async 
+buildEnvironment (file:///C:/
+Users/bcdev/gamified/atc-port
+al/node_modules/vite/dist/nod
+e/chunks/node.js:32849:64)
+    at async Object.build (fi
+le:///C:/Users/bcdev/gamified
+/atc-portal/node_modules/vite
+/dist/node/chunks/node.js:332
+71:19)
+    at async Object.buildApp 
+(file:///C:/Users/bcdev/gamif
+ied/atc-portal/node_modules/v
+ite/dist/node/chunks/node.js:
+33268:153)
+    at async CAC.<anonymous> 
+(file:///C:/Users/bcdev/gamif
+ied/atc-portal/node_modules/v
+ite/dist/node/cli.js:778:3) {
+  errors: [Getter/Setter]
+}[39m

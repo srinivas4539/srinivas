@@ -1,0 +1,11 @@
+{
+    "name": "atc-functions",
+    "version": "1.0.0",
+    "main": "index.js",
+    "dependencies": {
+        "firebase-admin": "^13.0.0",
+        "firebase-functions": "^6.0.0",
+        "nodemailer": "^8.0.4",
+        "pdfkit": "^0.16.0"
+    }
+}

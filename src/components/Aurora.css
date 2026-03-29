@@ -1,0 +1,43 @@
+.aurora-container {
+  width: 100%;
+  height: 100%;
+}
+
+.aurora-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  will-change: transform;
+  filter: blur(1px);
+}
+
+.aurora-content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  pointer-events: auto;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .aurora-canvas {
+    filter: blur(0.5px);
+  }
+}
+
+/* Prefers reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .aurora-canvas {
+    animation: none !important;
+    filter: none;
+  }
+}
